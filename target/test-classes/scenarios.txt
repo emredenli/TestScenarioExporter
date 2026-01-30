@@ -1,0 +1,77 @@
+// TANIMLAR - PARCA TANIM SCENARIOS
+
+PPS - Regression1 - Tanimlar/ParcaTanim - TEST1
+--------------------------------------------------------------
+Tags: PPS_Regression1_TanimlarParcaTanim_TEST1
+
+*deneme1
+*deneme1.1
+*deneme1.2
+
+PPS - Regression2 - Tanimlar/ParcaTanim - TEST2
+--------------------------------------------------------------
+Tags: PPS_Regression2_TanimlarParcaTanim_TEST2
+
+*deneme2
+*deneme2.1
+*deneme2.2
+
+PPS - Regression3 - Tanimlar/ParcaTanim - TEST3
+--------------------------------------------------------------
+Tags: PPS_Regression3_TanimlarParcaTanim_TEST3
+
+*deneme3
+*deneme3.1
+*deneme3.2
+
+PPS - Regression - Tanimlar/ParcaTanim - Parca Ekle
+--------------------------------------------------------------
+Tags: PPS_Regression_TanimlarParcaTanim_ParcaEkle
+
+* Ford Otosan Login olunur
+* FO-Tanımlar / Olusturulan tum kayitlari sil
+* FO-Tanımlar-Parça Tanim / Parça tanim ekranina gidilir
+* FO-Tanımlar-Parça Tanim / Kayıt ekleme ekranına gidilir
+* FO-Tanımlar-Parça Tanim / Parca Adi "parcaTest" yazilir
+* FO-Tanımlar-Parça Tanim / Parca Base No "10B759" yazilir
+* FO-Tanımlar-Parça Tanim / Fabrika "D1D4F" secilir
+* FO-Tanımlar-Parça Tanim / Parca Ara butonuna tiklanir
+* FO-Tanımlar-Parça Tanim / Parca No "MRK38 10B759 AA" secilir
+* FO-Tanımlar-Parça Tanim / Alt Parca Base No "10C700" yazilir
+* FO-Tanımlar-Parça Tanim / Alt Parca Ara butonuna tıklanır
+* FO-Tanımlar-Parça Tanim / Alt Parca No "MPZ38 10C700 AA" secilir
+* FO-Tanımlar-Parça Tanim / Plan Tipi "Stoklu" secilir
+* FO-Tanımlar-Parça Tanim / Aktif-Pasif "Evet" secilir
+* FO-Tanımlar-Parça Tanim / Emniyet Stogu "0" yazilir
+* FO-Tanımlar-Parça Tanim / Kaydet butonuna tıklanır
+* FO-Tanımlar-Parça Tanim / Başarılı PopUp'ın var olduğu kontrol edilir
+* FO-Tanımlar-Parça Tanim / Olusturan "edenli" yazilir ve filtrelenir
+* FO-Tanımlar-Parça Tanim / İlgili kaydin "parcaTest, MRK38 10B759 AA, MPZ38 10C700 AA, D1D4F, 0, Aktif, edenli, -" verileriyle olusturuldugu kontrol edilir
+
+PPS - Regression - Tanimlar/ParcaTanim - Parca Adi Guncelleme
+-------------------------------------------------------------------
+Tags: PPS_Regression_TanimlarParcaTanim_ParcaAdiGuncelleme
+
+* Ford Otosan Login olunur
+* FO-Tanımlar / Olusturulan tum kayitlari sil
+* FO-Tanımlar-Parça Tanim / Parça tanim ekranina gidilir
+* FO-Tanımlar-Parça Tanim / Kayıt ekleme ekranına gidilir
+* FO-Tanımlar-Parça Tanim / Parca Adi "parcaTest" yazilir
+* FO-Tanımlar-Parça Tanim / Parca Base No "10B759" yazilir
+* FO-Tanımlar-Parça Tanim / Fabrika "D1D4F" secilir
+* FO-Tanımlar-Parça Tanim / Parca Ara butonuna tiklanir
+* FO-Tanımlar-Parça Tanim / Parca No "MRK38 10B759 AA" secilir
+* FO-Tanımlar-Parça Tanim / Plan Tipi "Stoklu" secilir
+* FO-Tanımlar-Parça Tanim / Aktif-Pasif "Evet" secilir
+* FO-Tanımlar-Parça Tanim / Emniyet Stogu "0" yazilir
+* FO-Tanımlar-Parça Tanim / Kaydet butonuna tıklanır
+* FO-Tanımlar-Parça Tanim / Başarılı PopUp'ın var olduğu kontrol edilir
+* FO-Tanımlar-Parça Tanim / Olusturan "edenli" yazilir ve filtrelenir
+* FO-Tanımlar-Parça Tanim / İlgili kaydin "parcaTest, MRK38 10B759 AA, -, D1D4F, 0, Aktif, edenli, -" verileriyle olusturuldugu kontrol edilir
+* FO-Tanımlar-Parça Tanim / Duzenle butonuna tiklanir
+* FO-Tanımlar-Parça Tanim / Parca Adi "testParca" yazilir
+* FO-Tanımlar-Parça Tanim / Guncelle butonuna tiklanir
+* FO-Tanımlar-Parça Tanim / 'Kaydınız güncellendi.' mesaji ve basarili islem popupinin ekranda gorunur olmasi kontrol edilir
+* FO-Tanımlar-Parça Tanim / Olusturan "edenli" yazilir ve filtrelenir
+* FO-Tanımlar-Parça Tanim / İlgili kaydin "testParca, MRK38 1
+
